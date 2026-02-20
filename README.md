@@ -1,2 +1,1 @@
-# jack_rag
-ElectroTech Engineering RAG System
+d:\Projects\jack_rag\README.md

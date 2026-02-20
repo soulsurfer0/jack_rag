@@ -210,7 +210,12 @@ __marimo__/
 
 # Do not push source files
 files/
-tests/output/
+output/
+software/
 *.pdf
 *.dwg
+to_svg_tests.zip
+README_local.md
+
+
 

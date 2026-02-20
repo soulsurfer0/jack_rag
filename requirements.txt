@@ -1,0 +1,10 @@
+ezdxf==1.4.3
+fonttools==4.61.1
+numpy==2.4.2
+pandas==3.0.1
+pyparsing==3.3.2
+pypdf==6.7.1
+python-dateutil==2.9.0.post0
+six==1.17.0
+typing_extensions==4.15.0
+tzdata==2025.3
